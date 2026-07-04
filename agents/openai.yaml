@@ -1,0 +1,7 @@
+interface:
+  display_name: "Generator Assistant"
+  short_description: "仅在生成 Java 单体架构时统一模块骨架、分层目录与结构文件"
+  default_prompt: "Use $generator-assistant as the structural companion automatically paired by $xf-app-assistant during Java monolith architecture generation."
+
+policy:
+  allow_implicit_invocation: true
